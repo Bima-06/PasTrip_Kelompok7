@@ -142,6 +142,15 @@ img { max-width: 100%; }
 .kosong h3 { font-size: 1.2rem; }
 .kosong p { color: var(--pt-muted); }
 
+/* ---------- Halaman informasi ---------- */
+.halaman-informasi h2 { font-size: 1.2rem; margin-bottom: .75rem; }
+.panel-info, .faq-item { background: #fff; border: 1px solid var(--pt-line); border-radius: var(--pt-radius); padding: 1rem 1.1rem; }
+.panel-info p:last-child { margin-bottom: 0; }
+.daftar-kontak { display: grid; gap: .45rem; padding-left: 1.2rem; margin-bottom: 0; }
+.faq-list { display: grid; gap: .75rem; }
+.faq-item summary { color: var(--pt-green-900); font-weight: 700; cursor: pointer; }
+.faq-item p { color: var(--pt-muted); margin: .7rem 0 0; }
+
 .pagination { --bs-pagination-color: var(--pt-green-900); --bs-pagination-hover-color: var(--pt-green-900);
   --bs-pagination-active-bg: var(--pt-green-900); --bs-pagination-active-border-color: var(--pt-green-900);
   --bs-pagination-border-color: var(--pt-line); --bs-pagination-border-radius: 8px; gap: .35rem; }
@@ -252,7 +261,9 @@ img { max-width: 100%; }
 :root[data-theme="gelap"] .kosong,
 :root[data-theme="gelap"] .kartu-samping,
 :root[data-theme="gelap"] .info-kartu,
-:root[data-theme="gelap"] .ulasan-item {
+:root[data-theme="gelap"] .ulasan-item,
+:root[data-theme="gelap"] .panel-info,
+:root[data-theme="gelap"] .faq-item {
   background-color: #1b2c28;
 }
 
@@ -326,6 +337,7 @@ img { max-width: 100%; }
   border-color: #58766c;
   color: #d7eee5;
 }
+:root[data-theme="gelap"] .faq-item summary { color: #c4e5d8; }
 :root[data-theme="gelap"] .rincian .judul-kecil,
 :root[data-theme="gelap"] .rincian .baris,
 :root[data-theme="gelap"] .rincian .baris.total {

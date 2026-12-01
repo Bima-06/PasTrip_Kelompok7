@@ -93,7 +93,14 @@ const PT = (() => {
 
   /* ---- navbar dan footer (disisipkan agar tidak diulang di tiap halaman) ---- */
   const layout = (aktif) => {
-    const menu = [['Beranda', 'index.html', 'beranda'], ['Destinasi', 'destinasi.html', 'destinasi'], ['Tentang', '#footer', ''], ['Kontak', '#footer', '']];
+    const menu = [
+      ['Beranda', 'index.html', 'beranda'],
+      ['Destinasi', 'destinasi.html', 'destinasi'],
+      ['Tentang', 'tentang.html', 'tentang'],
+      ['Kontak', 'kontak.html', 'kontak'],
+      ['FAQ', 'faq.html', 'faq'],
+      ['Kebijakan Privasi', 'kebijakan-privasi.html', 'privasi']
+    ];
     const temaGelap = document.documentElement.dataset.theme === 'gelap';
     document.getElementById('header').innerHTML = `
       <nav class="navbar navbar-expand-md pt-nav" aria-label="Menu utama">
@@ -130,7 +137,7 @@ const PT = (() => {
             <p class="mb-0">Informasi wisata Nusantara: biaya perkiraan, fasilitas, dan akses yang transparan.</p>
           </div>
           <div class="col-6 col-md-2"><h2>Jelajahi</h2><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Semua Destinasi</a></li><li><a href="index.html#kategori">Kategori Wisata</a></li></ul></div>
-          <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="#footer">Tentang Kami</a></li><li><a href="#footer">FAQ</a></li><li><a href="#footer">Kebijakan Privasi</a></li></ul></div>
+          <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="tentang.html">Tentang Kami</a></li><li><a href="faq.html">FAQ</a></li><li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li></ul></div>
           <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>Email: ${esc(KONTAK.email)}</li><li>WhatsApp: ${esc(KONTAK.wa)}</li><li>Telepon: ${esc(KONTAK.tel)}</li></ul></div>
         </div>
         <hr>
