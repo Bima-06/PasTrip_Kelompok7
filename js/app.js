@@ -130,7 +130,7 @@ const PT = (() => {
           </div>
           <div class="col-6 col-md-2"><h2>Jelajahi</h2><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Semua Destinasi</a></li><li><a href="index.html#kategori">Kategori Wisata</a></li></ul></div>
           <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="#footer">Tentang Kami</a></li><li><a href="#footer">FAQ</a></li><li><a href="#footer">Kebijakan Privasi</a></li></ul></div>
-          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>email@wisata.id</li><li>+6288905935301</li><li>Media Sosial</li></ul></div>
+          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>Pastrip@wisata.id</li><li>+6288905935301</li><li>@PasTrip</li></ul></div>
         </div>
         <hr>
         <small>© 2026 PasTrip. Biaya bersifat perkiraan dan dapat berubah.</small>
