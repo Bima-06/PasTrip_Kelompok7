@@ -20,7 +20,6 @@
   const b = PT.biaya(d);
   const bintang = (n) => { const r = Math.round(n * 2) / 2; return '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '') + '☆'.repeat(5 - Math.ceil(r)); };
   const wa = `https://wa.me/${PT.KONTAK.wa}?text=${encodeURIComponent('Halo, saya ingin bertanya tentang tiket ' + d.nama)}`;
-  const arah = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(d.peta)}`;
 
   /* galeri: 4 item (foto/video) dengan label pengunggah dan tanggal */
   const galeri = [
@@ -93,8 +92,10 @@
               `<div class="col"><div class="info-kartu"><span class="ikon">${PT.svg(ik, 18)}</span><div><h3>${jd}</h3><p>${PT.esc(tx)}</p></div></div></div>`).join('')}</div>
           </section>
           <section><h2>Lokasi</h2>
-            <div class="peta">${PT.svg('pin', 34)}<span>${PT.esc(d.alamat)}</span></div>
-            <a class="btn btn-outline-pt btn-sm mt-2" href="${arah}" target="_blank" rel="noopener">Petunjuk Arah via Google Maps ↗</a>
+            <div class="peta">
+              <iframe src="https://www.google.com/maps?q=${encodeURIComponent(d.peta)}&amp;output=embed" title="Peta lokasi ${PT.esc(d.nama)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <p class="text-secondary small mt-2 mb-0">${PT.esc(d.alamat)}</p>
           </section>
           <section><h2>Ulasan Pengunjung</h2>
             <div class="ulasan-ringkas"><span class="angka">${d.rating.toFixed(1)}</span><span><span class="bintang" aria-hidden="true">${bintang(d.rating)}</span><br><small class="text-secondary">dari ${d.ulasan} ulasan pengunjung</small></span></div>
