@@ -16,7 +16,7 @@
    ========================================================== */
 const DESTINASI = [
   {
-    id: 'pantai-parangtritis', urutan: 1, nama: 'Pantai Parangtritis', kategori: 'Pantai',
+    id: 'pantai-parangtritis', urutan: 1, nama: 'Pantai Parangtritis', kategori: 'Wisata Pantai',
     lokasi: 'Kretek, Bantul, DI Yogyakarta', rating: 4.8, ulasan: 120,
     tiket: [15000, 15000], parkir: 5000, tambahan: [20000, 50000],
     tambahanLabel: 'delman, ATV, kuliner',
@@ -93,7 +93,7 @@ const DESTINASI = [
     peta: 'Desa Penglipuran, Bangli'
   },
   {
-    id: 'air-terjun-tumpak-sewu', urutan: 5, nama: 'Air Terjun Tumpak Sewu', kategori: 'Petualangan',
+    id: 'air-terjun-tumpak-sewu', urutan: 5, nama: 'Air Terjun Tumpak Sewu', kategori: 'Wisata Alam',
     lokasi: 'Lumajang, Jawa Timur', rating: 4.7, ulasan: 88,
     tiket: [20000, 20000], parkir: 5000, tambahan: [20000, 100000],
     tambahanLabel: 'pemandu trekking, kuliner',
@@ -229,7 +229,7 @@ const DESTINASI = [
     peta: 'Malioboro, Yogyakarta'
   },
   {
-    id: 'pantai-kuta', urutan: 13, nama: 'Pantai Kuta', kategori: 'Pantai',
+    id: 'pantai-kuta', urutan: 13, nama: 'Pantai Kuta', kategori: 'Wisata Pantai',
     lokasi: 'Badung, Bali', rating: 4.4, ulasan: 145,
     tiket: [0, 0], parkir: 5000, tambahan: [30000, 100000],
     tambahanLabel: 'sewa papan selancar, kuliner',

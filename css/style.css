@@ -73,7 +73,7 @@ img { max-width: 100%; }
 .kat-item { display: flex; flex-direction: column; align-items: center; gap: .55rem; text-decoration: none; color: var(--pt-green-900); font-weight: 600; font-size: .85rem; text-align: center; }
 .kat-ikon { width: 58px; height: 58px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; transition: transform .15s; }
 .kat-item:hover .kat-ikon { transform: scale(1.06); }
-.kat-alam, .kat-petualangan { background: #e0f3ee; color: #0f6b56; }
+.kat-alam { background: #e0f3ee; color: #0f6b56; }
 .kat-budaya, .kat-kuliner { background: #fde8d8; color: #a3400c; }
 .kat-pantai { background: #e3eefa; color: #1d5b94; }
 .kat-religi { background: #efe6f7; color: #5b2c83; }
@@ -96,13 +96,13 @@ img { max-width: 100%; }
 
 /* gradasi pengganti foto (tampil bila file di /img belum ada) */
 .bg-pantai { background: linear-gradient(180deg, #63b0e6, #173f66); }
-.bg-alam, .bg-petualangan { background: linear-gradient(180deg, #43c2a0, #0a4b40); }
+.bg-alam { background: linear-gradient(180deg, #43c2a0, #0a4b40); }
 .bg-budaya, .bg-kuliner { background: linear-gradient(180deg, #e8a06a, #6b2d08); }
 .bg-religi { background: linear-gradient(180deg, #c9a3e0, #4a2a66); }
 
 .badge-kat { display: inline-block; border: 1px solid; border-radius: 999px; padding: .1rem .6rem; font-size: .72rem; font-weight: 600; background: #fff; line-height: 1.5; }
 .badge-kat.kat-pantai { border-color: #8fb8e0; color: #1d5b94; background: #eaf3fb; }
-.badge-kat.kat-alam, .badge-kat.kat-petualangan { border-color: #8fd0bd; color: #0f6b56; background: #e8f6f1; }
+.badge-kat.kat-alam { border-color: #8fd0bd; color: #0f6b56; background: #e8f6f1; }
 .badge-kat.kat-budaya { border-color: #f0b58d; color: #a3400c; background: #fff1e6; }
 .badge-kat.kat-kuliner { border-color: #f0b58d; color: #8a4b00; background: #fff3dc; }
 .badge-kat.kat-religi { border-color: #c9a9e0; color: #5b2c83; background: #f4ecfa; }
@@ -212,6 +212,143 @@ img { max-width: 100%; }
 .footer .brand { background: #1c5650; color: #fff !important; display: inline-block; margin-bottom: .75rem; }
 .footer hr { border-color: rgba(255, 255, 255, .15); margin: 1.5rem 0 1rem; opacity: 1; }
 .footer small { color: #b6cfca; }
+
+/* ---------- Tema gelap ---------- */
+:root[data-theme="gelap"] {
+  color-scheme: dark;
+  --pt-mint-50: #111e1b;
+  --pt-mint-100: #192a26;
+  --pt-mint-200: #2b403a;
+  --pt-line: #38524b;
+  --pt-ink: #e3efea;
+  --pt-muted: #b2c4bd;
+  --bs-body-color: var(--pt-ink);
+  --bs-body-bg: var(--pt-mint-50);
+  --bs-link-color-rgb: 164, 215, 198;
+  --bs-link-hover-color-rgb: 244, 170, 132;
+}
+
+:root[data-theme="gelap"] h1,
+:root[data-theme="gelap"] h2,
+:root[data-theme="gelap"] h3,
+:root[data-theme="gelap"] h4,
+:root[data-theme="gelap"] .kartu-judul a,
+:root[data-theme="gelap"] .kat-item,
+:root[data-theme="gelap"] .harga-mulai strong,
+:root[data-theme="gelap"] .rincian dd,
+:root[data-theme="gelap"] .rincian .judul-kecil,
+:root[data-theme="gelap"] .rincian .baris.total dt,
+:root[data-theme="gelap"] .lihat,
+:root[data-theme="gelap"] .ulasan-ringkas .angka {
+  color: #c4e5d8;
+}
+:root[data-theme="gelap"] .text-secondary { color: var(--pt-muted) !important; }
+
+:root[data-theme="gelap"] .pt-nav,
+:root[data-theme="gelap"] .cari-box,
+:root[data-theme="gelap"] .kartu,
+:root[data-theme="gelap"] .panel-filter,
+:root[data-theme="gelap"] .kosong,
+:root[data-theme="gelap"] .kartu-samping,
+:root[data-theme="gelap"] .info-kartu,
+:root[data-theme="gelap"] .ulasan-item {
+  background-color: #1b2c28;
+}
+
+:root[data-theme="gelap"] .brand {
+  background: #29413a;
+  color: #d7eee5 !important;
+}
+
+:root[data-theme="gelap"] .pt-nav .nav-link,
+:root[data-theme="gelap"] .crumb,
+:root[data-theme="gelap"] .crumb a,
+:root[data-theme="gelap"] .btn-reset {
+  color: #b2c4bd;
+}
+
+:root[data-theme="gelap"] .pt-nav .nav-link:hover,
+:root[data-theme="gelap"] .pt-nav .nav-link.active {
+  color: #e3efea;
+}
+
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--pt-line);
+  border-radius: 999px;
+  color: var(--pt-green-900);
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+.theme-toggle svg { display: block; }
+.theme-toggle:hover { background: var(--pt-mint-100); }
+
+:root[data-theme="gelap"] .theme-toggle {
+  color: #d7eee5;
+  border-color: #58766c;
+}
+:root[data-theme="gelap"] .theme-toggle:hover { background: #29413a; }
+
+:root[data-theme="gelap"] .judul-halaman {
+  background: linear-gradient(90deg, #203630, var(--pt-mint-50));
+}
+:root[data-theme="gelap"] .cari-box input,
+:root[data-theme="gelap"] .bar-hasil select,
+:root[data-theme="gelap"] .form-select,
+:root[data-theme="gelap"] .form-control {
+  background-color: #1b2c28;
+  color: var(--pt-ink);
+  border-color: var(--pt-line);
+}
+:root[data-theme="gelap"] .cari-box input::placeholder { color: #91a79f; }
+:root[data-theme="gelap"] .btn-outline-pt {
+  background: #1b2c28;
+  color: #c4e5d8;
+  border-color: #78998e;
+}
+:root[data-theme="gelap"] .btn-outline-pt:hover,
+:root[data-theme="gelap"] .btn-outline-pt:focus-visible {
+  background: #29413a;
+}
+:root[data-theme="gelap"] .badge-kat {
+  background: #29413a;
+  border-color: #58766c;
+  color: #d7eee5;
+}
+:root[data-theme="gelap"] .rincian .judul-kecil,
+:root[data-theme="gelap"] .rincian .baris,
+:root[data-theme="gelap"] .rincian .baris.total {
+  background: #203630;
+}
+:root[data-theme="gelap"] .rincian .baris { border-color: var(--pt-line); }
+:root[data-theme="gelap"] .peta {
+  background: linear-gradient(180deg, #29413a, #192a26);
+  color: #d7eee5;
+}
+:root[data-theme="gelap"] .pagination {
+  --bs-pagination-color: #c4e5d8;
+  --bs-pagination-hover-color: #e3efea;
+  --bs-pagination-hover-bg: #29413a;
+  --bs-pagination-active-bg: #1b6b63;
+  --bs-pagination-active-border-color: #1b6b63;
+  --bs-pagination-border-color: var(--pt-line);
+  --bs-pagination-bg: #1b2c28;
+}
+:root[data-theme="gelap"] .form-check-input {
+  background-color: #1b2c28;
+  border-color: #78998e;
+}
+:root[data-theme="gelap"] .form-check-input:checked {
+  background-color: #1b6b63;
+  border-color: #1b6b63;
+}
+:root[data-theme="gelap"] .navbar-toggler { border-color: #58766c; }
+:root[data-theme="gelap"] .navbar-toggler-icon { filter: invert(1); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }

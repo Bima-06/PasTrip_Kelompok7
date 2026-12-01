@@ -8,6 +8,7 @@
     ['semua', 'Semua harga'], ['gratis', 'Gratis'], ['murah', '< Rp 25.000'],
     ['sedang', 'Rp 25.000 - 75.000'], ['mahal', '> Rp 75.000']
   ];
+  const KATEGORI_LAMA = { Petualangan: 'Wisata Alam', Pantai: 'Wisata Pantai', Religi: 'Wisata Religi' };
   const el = (id) => document.getElementById(id);
 
   /* ---------- filter harga memakai harga tiket terendah ----------
@@ -24,7 +25,7 @@
     const p = new URLSearchParams(location.search);
     const daftar = (k) => (p.get(k) || '').split(',').filter(Boolean);
     return {
-      q: p.get('q') || '', kat: daftar('kat'), fas: daftar('fas'),
+      q: p.get('q') || '', kat: [...new Set(daftar('kat').map((k) => KATEGORI_LAMA[k] || k))], fas: daftar('fas'),
       harga: p.get('harga') || 'semua', urut: p.get('urut') || 'populer',
       hal: Math.max(1, parseInt(p.get('hal') || '1', 10) || 1)
     };
@@ -133,6 +134,7 @@
   /* ---------- event ---------- */
   el('form-cari').addEventListener('submit', (e) => { e.preventDefault(); terapkan(); });
   el('form-filter').addEventListener('submit', (e) => { e.preventDefault(); terapkan(); });
+  el('form-filter').addEventListener('change', () => { dariForm(); render(); });
   el('btn-reset').addEventListener('click', reset);
   el('urut').addEventListener('change', () => { state.urut = el('urut').value; state.hal = 1; render(); });
   el('paging').addEventListener('click', (e) => {

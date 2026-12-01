@@ -7,7 +7,7 @@ PasTrip adalah website statis untuk membantu merencanakan perjalanan wisata. Set
 ## Fitur
 
 - Pencarian destinasi berdasarkan nama, lokasi, atau kategori
-- Kategori wisata: Wisata Alam, Wisata Budaya, Wisata Kuliner, Petualangan, Pantai, dan Religi
+- Kategori wisata: Wisata Alam, Wisata Budaya, Wisata Kuliner, Wisata Pantai, dan Wisata Religi
 - Filter berdasarkan rentang harga tiket, kategori, dan fasilitas
 - Pengurutan berdasarkan popularitas, rating, tiket termurah, atau total biaya terendah
 - Halaman detail dengan galeri foto dan video, fasilitas, akses, lokasi, dan ulasan
