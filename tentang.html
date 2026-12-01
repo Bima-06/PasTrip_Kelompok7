@@ -29,10 +29,16 @@
     <section class="tentang-intro" aria-labelledby="tentang-intro-judul">
       <div class="container">
         <div class="tentang-intro-grid">
-          <img class="tentang-intro-foto" src="img/desa-wisata-penglipuran.webp" alt="Suasana jalan di Desa Wisata Penglipuran" loading="lazy">
+          <figure class="tentang-intro-foto tentang-galeri" data-galeri-wisata>
+            <img class="tentang-galeri-foto" src="img/desa-wisata-penglipuran.webp" alt="Desa Wisata Penglipuran" loading="lazy">
+            <div class="tentang-galeri-transisi" aria-hidden="true"></div>
+            <div class="tentang-galeri-overlay">
+              <figcaption class="tentang-galeri-caption" data-foto-judul>Desa Wisata Penglipuran</figcaption>
+            </div>
+          </figure>
           <div class="tentang-intro-teks">
             <h2 id="tentang-intro-judul">Apa itu PasTrip?</h2>
-            <p>PasTrip adalah panduan wisata yang membantu kamu mengenal beragam destinasi di Indonesia sebelum berangkat. Cari inspirasi, lihat fasilitas dan akses, serta periksa perkiraan biaya seperti tiket dan parkir.</p>
+            <p>PasTrip adalah website informasi dan rekomendasi destinasi wisata untuk calon wisatawan usia muda yang merencanakan perjalanan lewat smartphone. Nilai utamanya adalah transparansi: pengguna dapat melihat perkiraan biaya per orang, kelengkapan fasilitas, kondisi akses, dan penilaian pengunjung sebelum memutuskan berangkat.</p>
             <p class="tentang-catatan">PasTrip bukan layanan pemesanan. Informasi biaya, jadwal, dan fasilitas dapat berubah, jadi pastikan kembali kepada pengelola destinasi sebelum berkunjung.</p>
           </div>
         </div>
@@ -89,6 +95,7 @@
 <footer class="footer" id="footer"></footer>
 <noscript><p class="container py-3">Aktifkan JavaScript untuk melihat menu dan informasi kontak bersama.</p></noscript>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/data.js" defer></script>
 <script src="js/app.js" defer></script>
 <script src="js/halaman.js" defer></script>
 </body>
