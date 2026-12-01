@@ -19,14 +19,12 @@
   const k = PT.KAT_KELAS[d.kategori];
   const b = PT.biaya(d);
   const bintang = (n) => { const r = Math.round(n * 2) / 2; return '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '') + '☆'.repeat(5 - Math.ceil(r)); };
-  const wa = `https://wa.me/${PT.KONTAK.wa}?text=${encodeURIComponent('Halo, saya ingin bertanya tentang tiket ' + d.nama)}`;
-
-  /* galeri: 4 item (foto/video) dengan label pengunggah dan tanggal */
+  /* Galeri memakai label tipe saja; media akan ditampilkan bila tersedia. */
   const galeri = [
-    { tipe: 'Foto', oleh: 'Pengunjung', tgl: '12 Okt 2026' },
-    { tipe: 'Foto', oleh: 'Pengunjung', tgl: '3 Okt 2026' },
-    { tipe: d.video ? 'Video' : 'Foto', oleh: 'Pengelola', tgl: '28 Sep 2026' }, // 'Video' hanya bila data.js punya field video
-    { tipe: 'Foto', oleh: 'Pengunjung', tgl: '15 Sep 2026' }
+    { tipe: 'Foto' },
+    { tipe: 'Foto' },
+    { tipe: d.video ? 'Video' : 'Foto' },
+    { tipe: 'Foto' }
   ];
   const labelTipe = (g) => (g.tipe === 'Video' ? '▶ Video' : 'Foto');
 
@@ -37,12 +35,7 @@
     ['clock', 'Jam Operasional', `${d.jam}. Diperbarui ${PT.DIPERBARUI}.`]
   ];
 
-  const ulasanContoh = [
-    { nama: 'Rina Putri', tanggal: '5 Okt 2026', bintang: 5, isi: 'Informasi biaya di sini cocok dengan yang saya temui di lokasi.' },
-    { nama: 'Budi Santoso', tanggal: '28 Sep 2026', bintang: 4, isi: 'Tempatnya menarik dan mudah dicari. Datang lebih pagi supaya tidak terlalu ramai.' },
-    { nama: 'Dewi Lestari', tanggal: '14 Sep 2026', bintang: 4.5, isi: 'Cocok untuk liburan bersama teman dan keluarga.' }
-  ];
-  const ulasan = d.ulasanList || ulasanContoh;
+  const ulasan = Array.isArray(d.ulasanList) ? d.ulasanList : [];
 
   const lainnya = DESTINASI.filter((x) => x.id !== d.id)
     .sort((x, y) => (y.kategori === d.kategori) - (x.kategori === d.kategori) || x.urutan - y.urutan)
@@ -53,6 +46,7 @@
       <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> / <a href="destinasi.html">Destinasi</a> / <span aria-current="page">${PT.esc(d.nama)}</span></nav>
       <div class="detail-judul"><h1>${PT.esc(d.nama)}</h1><span class="badge-kat kat-${k}">${d.kategori}</span></div>
       <p class="detail-meta"><span>${PT.esc(d.lokasi)}</span><span class="rating">★ ${d.rating.toFixed(1)} (${d.ulasan} ulasan) • Diperbarui ${PT.DIPERBARUI}</span></p>
+      <p class="catatan-kecil">Rating dan ulasan adalah data contoh.</p>
 
       <div class="detail-grid">
         <section class="galeri" aria-label="Galeri foto dan video">
@@ -61,7 +55,7 @@
             ${galeri.map((g, i) => `<button type="button" class="thumb bg-${k}" data-i="${i}" aria-pressed="${i === 0}" aria-label="Tampilkan ${g.tipe.toLowerCase()} ${i + 1}">
               ${PT.img(PT.fotoSrc(d, i + 1), `${d.nama}, ${g.tipe.toLowerCase()} ${i + 1}`)}
               ${g.tipe === 'Video' ? '<span class="play" aria-hidden="true">▶</span>' : ''}
-              <span class="tag-atas">${labelTipe(g)}</span><span class="tag-bawah">${g.oleh} · ${g.tgl}</span></button>`).join('')}
+              <span class="tag-atas">${labelTipe(g)}</span></button>`).join('')}
           </div>
         </section>
 
@@ -75,10 +69,10 @@
               <div class="baris total"><dt>Total / orang</dt><dd>${b.total}</dd></div>
             </dl>
             <p class="catatan-kecil">* Perkiraan, dapat berubah.${d.catatan ? ' ' + PT.esc(d.catatan) : ''} Tiket dibeli di loket atau hubungi pengelola.</p>
-            <span class="terverifikasi">${PT.svg('check', 14)} Pengelola Terverifikasi</span>
             <div class="d-grid gap-2">
-              <a class="btn btn-pt" href="${wa}" target="_blank" rel="noopener">Hubungi via WhatsApp</a>
-              <a class="btn btn-outline-pt" href="tel:${PT.KONTAK.tel}">Telepon Pengelola</a>
+              ${PT.KONTAK.wa !== 'ISI_DI_SINI' ? `<a class="btn btn-pt" href="https://wa.me/${encodeURIComponent(PT.KONTAK.wa)}?text=${encodeURIComponent('Halo, saya ingin bertanya tentang tiket ' + d.nama)}" target="_blank" rel="noopener">Hubungi via WhatsApp</a>` : ''}
+              ${PT.KONTAK.tel !== 'ISI_DI_SINI' ? `<a class="btn btn-outline-pt" href="tel:${PT.esc(PT.KONTAK.tel)}">Telepon Pengelola</a>` : ''}
+              ${PT.KONTAK.wa === 'ISI_DI_SINI' && PT.KONTAK.tel === 'ISI_DI_SINI' ? '<p class="catatan-kecil mb-0">Kontak pengelola belum tersedia.</p>' : ''}
             </div>
           </div>
         </aside>
@@ -99,10 +93,10 @@
           </section>
           <section><h2>Ulasan Pengunjung</h2>
             <div class="ulasan-ringkas"><span class="angka">${d.rating.toFixed(1)}</span><span><span class="bintang" aria-hidden="true">${bintang(d.rating)}</span><br><small class="text-secondary">dari ${d.ulasan} ulasan pengunjung</small></span></div>
-            ${ulasan.map((u) => `<article class="ulasan-item"><span class="avatar" aria-hidden="true">${PT.esc(u.nama[0])}</span>
+            ${ulasan.length ? ulasan.map((u) => `<article class="ulasan-item"><span class="avatar" aria-hidden="true">${PT.esc(u.nama[0])}</span>
               <div class="flex-grow-1"><div class="d-flex"><span class="nama">${PT.esc(u.nama)}</span><span class="tgl">${u.tanggal}</span></div>
               <span class="bintang small" aria-label="${u.bintang} dari 5 bintang">${bintang(u.bintang)} <span class="text-body">${u.bintang.toFixed(1)}</span></span>
-              <p>${PT.esc(u.isi)}</p></div></article>`).join('')}
+              <p>${PT.esc(u.isi)}</p></div></article>`).join('') : '<p class="text-secondary">Belum ada ulasan</p>'}
           </section>
         </div>
       </div>
@@ -120,7 +114,7 @@
   const utama = document.getElementById('galeri-utama');
   const tampil = (i) => {
     const g = galeri[i];
-    const tag = `<span class="tag-atas">${labelTipe(g)}</span><span class="tag-bawah${g.tipe === 'Video' ? ' tag-kanan' : ''}">${g.oleh} · ${g.tgl}</span>`;
+    const tag = `<span class="tag-atas">${labelTipe(g)}</span>`;
     if (g.tipe === 'Video') {
       /* video dimuat hanya saat diklik (preload="none") supaya halaman tetap ringan */
       utama.innerHTML = `<video class="video-utama" controls preload="none" playsinline poster="${PT.fotoSrc(d, i + 1)}" aria-label="Video ${PT.esc(d.nama)}">

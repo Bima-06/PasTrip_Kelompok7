@@ -11,7 +11,8 @@ const PT = (() => {
   const IKON_KAT = { 'Wisata Alam': 'mountain', 'Wisata Budaya': 'landmark', 'Wisata Kuliner': 'utensils', 'Wisata Pantai': 'waves', 'Wisata Religi': 'worship' };
   const FASILITAS = ['Parkir', 'Toilet', 'Musala', 'Warung Makan', 'Penginapan', 'Akses Disabilitas'];
   const DIPERBARUI = '12 Okt 2026';
-  const KONTAK = { wa: '6288905935301', tel: '+6288905935301' }; // nomor contoh
+  const KONTAK_PLACEHOLDER = 'ISI_DI_SINI';
+  const KONTAK = { wa: KONTAK_PLACEHOLDER, tel: KONTAK_PLACEHOLDER, email: KONTAK_PLACEHOLDER }; // Placeholder sampai kontak resmi tersedia.
 
   /* ---- ikon (garis, 24px) ---- */
   const ICONS = {
@@ -130,7 +131,7 @@ const PT = (() => {
           </div>
           <div class="col-6 col-md-2"><h2>Jelajahi</h2><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Semua Destinasi</a></li><li><a href="index.html#kategori">Kategori Wisata</a></li></ul></div>
           <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="#footer">Tentang Kami</a></li><li><a href="#footer">FAQ</a></li><li><a href="#footer">Kebijakan Privasi</a></li></ul></div>
-          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>email@wisata.id</li><li>+6288905935301</li><li>Media Sosial</li></ul></div>
+          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>Email: ${esc(KONTAK.email)}</li><li>WhatsApp: ${esc(KONTAK.wa)}</li><li>Telepon: ${esc(KONTAK.tel)}</li></ul></div>
         </div>
         <hr>
         <small>© 2026 PasTrip. Biaya bersifat perkiraan dan dapat berubah.</small>

@@ -296,9 +296,9 @@ const DESTINASI = [
     alamat: 'Jl. Ahmad Yani No.128, Gilingan, Banjarsari, Surakarta, Jawa Tengah',
     peta: 'Masjid Raya Sheikh Zayed, Surakarta',
     ulasanList: [
-      { nama: 'Nabila Rahma', tanggal: '18 Nov 2026', bintang: 5, isi: 'Arsitektur masjidnya indah dan suasananya terasa tenang. Pengunjung perlu menjaga kesopanan.' },
-      { nama: 'Fajar Pratama', tanggal: '9 Nov 2026', bintang: 5, isi: 'Tempatnya bersih dan megah. Datang di luar waktu ramai supaya bisa berkunjung dengan nyaman.' },
-      { nama: 'Aisyah Putri', tanggal: '27 Okt 2026', bintang: 4.5, isi: 'Tempat ibadah yang nyaman sekaligus menarik untuk melihat detail arsitekturnya.' }
+      { nama: 'Nabila Rahma', tanggal: '10 Okt 2026', bintang: 5, isi: 'Arsitektur masjidnya indah dan suasananya terasa tenang. Pengunjung perlu menjaga kesopanan.' },
+      { nama: 'Fajar Pratama', tanggal: '2 Okt 2026', bintang: 5, isi: 'Tempatnya bersih dan megah. Datang di luar waktu ramai supaya bisa berkunjung dengan nyaman.' },
+      { nama: 'Aisyah Putri', tanggal: '25 Sep 2026', bintang: 4.5, isi: 'Tempat ibadah yang nyaman sekaligus menarik untuk melihat detail arsitekturnya.' }
     ]
   }
 ];
