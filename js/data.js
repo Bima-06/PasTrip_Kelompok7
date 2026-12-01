@@ -278,5 +278,27 @@ const DESTINASI = [
     },
     alamat: 'Dieng, Wonosobo, Jawa Tengah',
     peta: 'Dataran Tinggi Dieng, Wonosobo'
+  },
+  {
+    id: 'masjid-raya-sheikh-zayed', urutan: 16, nama: 'Masjid Raya Sheikh Zayed', kategori: 'Wisata Religi',
+    lokasi: 'Banjarsari, Surakarta, Jawa Tengah', rating: 4.8, ulasan: 3,
+    tiket: [0, 0], parkir: 0, parkirLabel: 'Cek tarif di lokasi', tambahan: [0, 0],
+    fasilitas: ['Parkir', 'Toilet'],
+    aktivitas: ['Beribadah', 'Melihat arsitektur masjid'],
+    jam: 'Cek jadwal kunjungan dan aturan area masjid sebelum berangkat',
+    catatan: 'Masuk masjid gratis; biaya parkir dan informasi kunjungan dapat berubah.',
+    deskripsi: 'Masjid Raya Sheikh Zayed di Surakarta, dikenal dengan arsitektur megah dan menjadi tempat ibadah sekaligus tujuan wisata religi. Hormati aturan dan suasana ibadah selama berkunjung.',
+    logistik: {
+      jalan: 'Berada di kawasan Gilingan, Banjarsari, Surakarta.',
+      parkir: 'Tersedia area parkir; cek tarif terbaru di lokasi.',
+      transport: 'Dapat dijangkau dari pusat Kota Surakarta dengan kendaraan pribadi atau transportasi daring.'
+    },
+    alamat: 'Jl. Ahmad Yani No.128, Gilingan, Banjarsari, Surakarta, Jawa Tengah',
+    peta: 'Masjid Raya Sheikh Zayed, Surakarta',
+    ulasanList: [
+      { nama: 'Nabila Rahma', tanggal: '18 Nov 2026', bintang: 5, isi: 'Arsitektur masjidnya indah dan suasananya terasa tenang. Pengunjung perlu menjaga kesopanan.' },
+      { nama: 'Fajar Pratama', tanggal: '9 Nov 2026', bintang: 5, isi: 'Tempatnya bersih dan megah. Datang di luar waktu ramai supaya bisa berkunjung dengan nyaman.' },
+      { nama: 'Aisyah Putri', tanggal: '27 Okt 2026', bintang: 4.5, isi: 'Tempat ibadah yang nyaman sekaligus menarik untuk melihat detail arsitekturnya.' }
+    ]
   }
 ];
