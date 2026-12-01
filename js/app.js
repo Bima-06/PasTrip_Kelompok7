@@ -12,7 +12,7 @@ const PT = (() => {
   const FASILITAS = ['Parkir', 'Toilet', 'Musala', 'Warung Makan', 'Penginapan', 'Akses Disabilitas'];
   const DIPERBARUI = '12 Okt 2026';
   const KONTAK_PLACEHOLDER = 'ISI_DI_SINI';
-  const KONTAK = { wa: KONTAK_PLACEHOLDER, tel: KONTAK_PLACEHOLDER, email: 'Pastrip@wisata.id', nomorWhatsApp: '+6288905935301', sosial: '@PasTrip' };
+  const KONTAK = { wa: KONTAK_PLACEHOLDER, tel: KONTAK_PLACEHOLDER, email: 'Pastrip@wisata.id', nomorWhatsApp: '+6288905935301', sosial: '@PasTrip', sosialUrl: 'https://www.instagram.com/PasTrip/' };
 
   /* ---- ikon (garis, 24px) ---- */
   const ICONS = {
@@ -137,7 +137,7 @@ const PT = (() => {
           </div>
           <div class="col-6 col-md-2"><h2>Jelajahi</h2><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Semua Destinasi</a></li><li><a href="index.html#kategori">Kategori Wisata</a></li></ul></div>
           <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="#footer">Tentang Kami</a></li><li><a href="#footer">FAQ</a></li><li><a href="#footer">Kebijakan Privasi</a></li></ul></div>
-          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li>${KONTAK.email}</li><li>WhatsApp: ${KONTAK.nomorWhatsApp}</li><li>${KONTAK.sosial}</li></ul></div>
+          <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li><a href="mailto:${KONTAK.email}">${KONTAK.email}</a></li><li><a href="https://wa.me/${KONTAK.nomorWhatsApp.replace(/\D/g, '')}">WhatsApp: ${KONTAK.nomorWhatsApp}</a></li><li><a href="${KONTAK.sosialUrl}" target="_blank" rel="noopener noreferrer">${KONTAK.sosial}</a></li></ul></div>
         </div>
         <hr>
         <small>© 2026 PasTrip. Biaya bersifat perkiraan dan dapat berubah.</small>

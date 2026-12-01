@@ -38,6 +38,28 @@ img { max-width: 100%; }
 .pt-nav .nav-link { color: var(--pt-muted); font-size: .9rem; }
 .pt-nav .nav-link:hover { color: var(--pt-green-900); }
 .pt-nav .nav-link.active { color: var(--pt-green-900); font-weight: 700; }
+body[data-halaman="beranda"] #header { position: absolute; inset: 0 0 auto; z-index: 20; }
+body[data-halaman="beranda"] .pt-nav { background: transparent; box-shadow: none; transition: background-color .2s ease, box-shadow .2s ease, backdrop-filter .2s ease; }
+body[data-halaman="beranda"] .pt-nav:hover,
+body[data-halaman="beranda"] .pt-nav:focus-within { background: rgba(27, 44, 40, .96); box-shadow: none; backdrop-filter: blur(8px); }
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav:hover,
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav:focus-within { background: rgba(27, 44, 40, .96); box-shadow: none; backdrop-filter: blur(8px); }
+body[data-halaman="beranda"] .pt-nav .nav-link,
+body[data-halaman="beranda"] .pt-nav .nav-link:hover,
+body[data-halaman="beranda"] .pt-nav .nav-link.active { color: #fff; text-shadow: 0 1px 5px rgba(0, 0, 0, .5); }
+body[data-halaman="beranda"] .pt-nav .brand { background: transparent; color: #fff !important; }
+body[data-halaman="beranda"] .pt-nav .theme-toggle { border-color: rgba(255, 255, 255, .65); color: #fff; }
+body[data-halaman="beranda"] .pt-nav .navbar-toggler { border-color: rgba(255, 255, 255, .65); }
+body[data-halaman="beranda"] .pt-nav .navbar-toggler-icon { filter: invert(1); }
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav { background: transparent; box-shadow: none; }
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav .nav-link,
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav .nav-link:hover,
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav .nav-link.active { color: #fff; }
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav .brand { background: transparent; color: #fff !important; }
+:root[data-theme="gelap"] body[data-halaman="beranda"] .pt-nav .theme-toggle { border-color: rgba(255, 255, 255, .65); color: #fff; }
+@media (max-width: 767.98px) {
+  body[data-halaman="beranda"] .pt-nav:focus-within .navbar-collapse { margin-top: .5rem; padding: .75rem; border-radius: 12px; background: rgba(7, 34, 32, .94); }
+}
 
 /* ---------- Tombol ---------- */
 .btn-pt { background: var(--pt-orange); border: 1px solid var(--pt-orange); color: #fff; font-weight: 600; border-radius: 10px; }
@@ -62,6 +84,14 @@ img { max-width: 100%; }
 .cari-box input:focus { outline: none; }
 .cari-box:focus-within { outline: 3px solid #9fe0d3; }
 .hero .contoh { color: #cfe3df; font-size: .8rem; }
+.hero-beranda { min-height: clamp(440px, calc(100vh - 4.5rem), 760px); display: grid; align-items: center; padding: 5rem 0;
+  background: linear-gradient(180deg, rgba(7, 22, 20, .12), rgba(7, 22, 20, .48)), url("../img/pantai-parangtritis.webp") center / cover no-repeat; }
+.hero-beranda::before, .hero-beranda::after { display: none; }
+.hero-video, .hero-video-lapisan { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-video { object-fit: cover; object-position: center 52%; }
+.hero-video-lapisan { pointer-events: none; background: linear-gradient(90deg, rgba(5, 20, 18, .28), rgba(5, 20, 18, .12) 50%, rgba(5, 20, 18, .28)), linear-gradient(180deg, rgba(5, 20, 18, .12), rgba(5, 20, 18, .58)); }
+.hero-beranda h1 { max-width: 52rem; margin-inline: auto; font-size: clamp(2.1rem, 5vw, 3.4rem); text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
+.hero-beranda p.lead { text-shadow: 0 1px 12px rgba(0, 0, 0, .4); }
 
 /* ---------- Section umum ---------- */
 .bagian { padding: 3.2rem 0; }
@@ -415,4 +445,5 @@ img { max-width: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  .hero-video { display: none; }
 }

@@ -1,6 +1,12 @@
 (() => {
   PT.layout('beranda');
 
+  const heroVideo = document.querySelector('.hero-video');
+  if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroVideo.removeAttribute('autoplay');
+    heroVideo.pause();
+  }
+
   document.getElementById('kategori-daftar').innerHTML = PT.KATEGORI.map((k) =>
     `<div class="col"><a class="kat-item" href="destinasi.html?kat=${encodeURIComponent(k)}">
        <span class="kat-ikon kat-${PT.KAT_KELAS[k]}">${PT.svg(PT.IKON_KAT[k], 24)}</span><span>${k}</span>

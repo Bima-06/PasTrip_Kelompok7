@@ -6,10 +6,10 @@
   if (halaman === 'kontak') {
     const daftar = document.getElementById('kontak-daftar');
     daftar.innerHTML = [
-      ['Email', PT.KONTAK.email],
-      ['WhatsApp', PT.KONTAK.nomorWhatsApp],
-      ['Media sosial', PT.KONTAK.sosial]
-    ].map(([label, nilai]) => `<li><strong>${label}:</strong> ${PT.esc(nilai)}</li>`).join('');
+      { label: 'Email', href: `mailto:${PT.KONTAK.email}`, nilai: PT.KONTAK.email },
+      { label: 'WhatsApp', href: `https://wa.me/${PT.KONTAK.nomorWhatsApp.replace(/\D/g, '')}`, nilai: PT.KONTAK.nomorWhatsApp },
+      { label: 'Media sosial', href: PT.KONTAK.sosialUrl, nilai: PT.KONTAK.sosial, eksternal: true }
+    ].map(({ label, href, nilai, eksternal }) => `<li><strong>${PT.esc(label)}:</strong> <a href="${PT.esc(href)}"${eksternal ? ' target="_blank" rel="noopener noreferrer"' : ''}>${PT.esc(nilai)}</a></li>`).join('');
   }
 
   if (halaman === 'tentang') {
