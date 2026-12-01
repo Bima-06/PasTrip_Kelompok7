@@ -9,37 +9,79 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 <title>Tentang PasTrip</title>
-<meta name="description" content="Kenali tujuan PasTrip dan tim pengembangnya.">
+<meta name="description" content="Kenali PasTrip, panduan untuk menemukan destinasi wisata Nusantara dengan informasi dan perkiraan biaya yang jelas.">
 </head>
 <body data-halaman="tentang">
 <a class="skip-link" href="#isi">Langsung ke konten</a>
 <header id="header"></header>
-<main id="isi" class="halaman-informasi">
-  <div class="judul-halaman">
-    <div class="container">
+<main id="isi" class="halaman-informasi halaman-tentang">
+  <section class="tentang-hero" aria-labelledby="tentang-judul">
+    <img class="tentang-hero-foto" src="img/gunung-bromo.webp" alt="" fetchpriority="high">
+    <div class="tentang-hero-lapisan"></div>
+    <div class="container tentang-hero-isi">
       <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a> / <span aria-current="page">Tentang</span></nav>
-      <h1>Tentang PasTrip</h1>
-      <p class="mb-0 text-secondary">Informasi wisata Nusantara dengan biaya yang transparan.</p>
+      <h1 id="tentang-judul">Jelajahi Nusantara dengan lebih yakin</h1>
+      <p>Temukan tempat baru, pahami perkiraan biayanya, lalu rencanakan perjalananmu dengan tenang.</p>
     </div>
-  </div>
-  <div class="container py-4">
-    <section class="panel-info mb-4" aria-labelledby="tujuan-judul">
-      <h2 id="tujuan-judul">Tujuan situs</h2>
-      <p>PasTrip adalah situs statis untuk membantu merencanakan perjalanan wisata. Situs ini menyajikan perkiraan biaya, fasilitas, akses transportasi, dan informasi destinasi agar pengunjung dapat membandingkan pilihan sebelum berangkat.</p>
-      <p class="mb-0">Informasi di situs ini bukan sistem pemesanan. Tarif, jadwal, dan fasilitas dapat berubah; periksa kembali kepada pengelola destinasi sebelum berkunjung.</p>
+  </section>
+
+  <div class="tentang-konten">
+    <section class="tentang-intro" aria-labelledby="tentang-intro-judul">
+      <div class="container">
+        <div class="tentang-intro-grid">
+          <img class="tentang-intro-foto" src="img/desa-wisata-penglipuran.webp" alt="Suasana jalan di Desa Wisata Penglipuran" loading="lazy">
+          <div class="tentang-intro-teks">
+            <h2 id="tentang-intro-judul">Apa itu PasTrip?</h2>
+            <p>PasTrip adalah panduan wisata yang membantu kamu mengenal beragam destinasi di Indonesia sebelum berangkat. Cari inspirasi, lihat fasilitas dan akses, serta periksa perkiraan biaya seperti tiket dan parkir.</p>
+            <p class="tentang-catatan">PasTrip bukan layanan pemesanan. Informasi biaya, jadwal, dan fasilitas dapat berubah, jadi pastikan kembali kepada pengelola destinasi sebelum berkunjung.</p>
+          </div>
+        </div>
+      </div>
     </section>
-    <section class="panel-info" aria-labelledby="tim-judul">
-      <h2 id="tim-judul">Tim pengembang</h2>
-      <div class="table-responsive">
-        <table class="table table-sm mb-0">
-          <thead><tr><th scope="col">Nama</th><th scope="col">NIM</th></tr></thead>
-          <tbody>
-            <tr><td>Bintang Fajar Khoiru Rizal</td><td>K3525001</td></tr>
-            <tr><td>Queennera Martha Kusuma Wardhani</td><td>K3525012</td></tr>
-            <tr><td>Riska Nur Rahmawati</td><td>K3525039</td></tr>
-            <tr><td>Arofa Karindra Bimantara</td><td>K3525051</td></tr>
-          </tbody>
-        </table>
+
+    <section class="tentang-manfaat" aria-labelledby="manfaat-judul">
+      <div class="container">
+        <h2 id="manfaat-judul">Kenapa merencanakan perjalanan dengan PasTrip?</h2>
+        <div class="tentang-manfaat-grid">
+          <article class="tentang-manfaat-item">
+            <span class="tentang-manfaat-ikon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M8 13.5A3.5 3.5 0 0 1 11.5 10H38v28H11.5A3.5 3.5 0 0 1 8 34.5v-21Z" stroke="currentColor" stroke-width="2.5"/><path d="M8 15h25M16 24h14M16 30h9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Perkiraan biaya lebih jelas</h3>
+            <p>Lihat rincian tiket, parkir, biaya tambahan, dan total perkiraan agar anggaran perjalanan lebih mudah disiapkan.</p>
+          </article>
+          <article class="tentang-manfaat-item">
+            <span class="tentang-manfaat-ikon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M38 20c0 10-14 22-14 22S10 30 10 20a14 14 0 1 1 28 0Z" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="20" r="4.5" stroke="currentColor" stroke-width="2.5"/></svg>
+            </span>
+            <h3>Info penting dalam satu tempat</h3>
+            <p>Kenali fasilitas, akses transportasi, lokasi, foto, dan ulasan untuk membantu memilih destinasi yang cocok.</p>
+          </article>
+          <article class="tentang-manfaat-item">
+            <span class="tentang-manfaat-ikon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M20 11H39v26H20M9 17h17M9 24h17M9 31h17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="m31 17 4 4 7-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Mudah membandingkan pilihan</h3>
+            <p>Gunakan pencarian, kategori, filter, dan pengurutan untuk menemukan tempat wisata sesuai minat dan anggaran.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container tentang-tim" aria-labelledby="tim-judul">
+      <div class="panel-info">
+        <h2 id="tim-judul">Tim pengembang</h2>
+        <div class="table-responsive">
+          <table class="table table-sm mb-0">
+            <thead><tr><th scope="col">Nama</th><th scope="col">NIM</th></tr></thead>
+            <tbody>
+              <tr><td>Bintang Fajar Khoiru Rizal</td><td>K3525001</td></tr>
+              <tr><td>Queennera Martha Kusuma Wardhani</td><td>K3525012</td></tr>
+              <tr><td>Riska Nur Rahmawati</td><td>K3525039</td></tr>
+              <tr><td>Arofa Karindra Bimantara</td><td>K3525051</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
   </div>

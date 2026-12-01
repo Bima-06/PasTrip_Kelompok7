@@ -147,6 +147,49 @@ img { max-width: 100%; }
 .halaman-informasi h2 { font-size: 1.2rem; margin-bottom: .75rem; }
 .panel-info, .faq-item { background: #fff; border: 1px solid var(--pt-line); border-radius: var(--pt-radius); padding: 1rem 1.1rem; }
 .panel-info p:last-child { margin-bottom: 0; }
+.tentang-hero { position: relative; min-height: 350px; display: flex; align-items: center; overflow: hidden; color: #fff; background: var(--pt-green-900); }
+.tentang-hero-foto, .tentang-hero-lapisan { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tentang-hero-foto { object-fit: cover; object-position: center 48%; }
+.tentang-hero-lapisan { background: linear-gradient(90deg, rgba(7, 34, 32, .88), rgba(7, 34, 32, .48) 58%, rgba(7, 34, 32, .12)); }
+.tentang-hero-isi { position: relative; z-index: 1; padding-block: 3.5rem; }
+.tentang-hero .crumb, .tentang-hero .crumb a { color: #e0eee9; }
+.tentang-hero h1 { max-width: 740px; color: #fff; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.12; margin: 0 0 .85rem; }
+.tentang-hero-isi > p { max-width: 600px; margin: 0; color: #f0f7f4; font-size: clamp(1rem, 2vw, 1.15rem); }
+.tentang-konten { position: relative; margin-top: -1.5rem; }
+.tentang-intro { position: relative; padding: 4.5rem 0 3.5rem; border-radius: 28px 28px 0 0; background: #fff; }
+.tentang-intro-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 3rem); align-items: center; }
+.tentang-intro-foto { display: block; width: 100%; aspect-ratio: 1.2; object-fit: cover; border-radius: 18px; }
+.tentang-intro-teks h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin-bottom: .85rem; }
+.tentang-intro-teks > p { max-width: 620px; font-size: 1rem; line-height: 1.75; }
+.tentang-intro-teks .tentang-catatan { color: var(--pt-muted); font-size: .82rem; line-height: 1.6; margin: 1.1rem 0 0; }
+.tentang-manfaat { padding: 1.25rem 0 4.5rem; background: #fff; }
+.tentang-manfaat h2 { max-width: 700px; font-size: clamp(1.5rem, 3vw, 1.9rem); margin-bottom: 2rem; }
+.tentang-manfaat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); }
+.tentang-manfaat-item { border-top: 2px solid var(--pt-mint-200); padding-top: 1.25rem; }
+.tentang-manfaat-ikon { display: inline-flex; width: 56px; height: 56px; align-items: center; justify-content: center; border-radius: 15px; background: #e4f1ed; color: var(--pt-green-800); }
+.tentang-manfaat-ikon svg { display: block; width: 38px; height: 38px; }
+.tentang-manfaat-item h3 { margin: 1rem 0 .55rem; font-size: 1.1rem; }
+.tentang-manfaat-item p { max-width: 360px; margin: 0; color: var(--pt-muted); line-height: 1.7; }
+.tentang-tim { max-width: 900px; padding-top: 0; padding-bottom: 4rem; }
+.tentang-tim .panel-info { padding: 1.25rem 1.4rem; }
+.tentang-tim h2 { font-size: 1.2rem; }
+:root[data-theme="gelap"] .tentang-intro,
+:root[data-theme="gelap"] .tentang-manfaat { background: #1b2c28; }
+:root[data-theme="gelap"] .tentang-manfaat-ikon { background: #29413a; color: #c4e5d8; }
+:root[data-theme="gelap"] .tentang-manfaat-item { border-color: #3a554c; }
+@media (max-width: 767.98px) {
+  .tentang-hero { min-height: 330px; }
+  .tentang-hero-isi { padding-block: 3rem; }
+  .tentang-intro { padding: 3.25rem 0 2.75rem; }
+  .tentang-intro-grid, .tentang-manfaat-grid { grid-template-columns: minmax(0, 1fr); }
+  .tentang-intro-foto { aspect-ratio: 1.45; }
+  .tentang-manfaat { padding: .5rem 0 3.25rem; }
+  .tentang-manfaat-grid { gap: 1.5rem; }
+  .tentang-manfaat-item { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 1rem; align-items: center; }
+  .tentang-manfaat-item h3 { margin: 0 0 .35rem; }
+  .tentang-manfaat-item p { grid-column: 2; }
+  .tentang-tim { padding-bottom: 2.75rem; }
+}
 .daftar-kontak { display: grid; gap: .45rem; padding-left: 1.2rem; margin-bottom: 0; }
 .faq-list { display: grid; gap: .75rem; }
 .faq-item summary { color: var(--pt-green-900); font-weight: 700; cursor: pointer; }
