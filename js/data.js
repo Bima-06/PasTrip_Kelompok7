@@ -3,9 +3,9 @@
 
    Cara membaca angka:
    - tiket   : [harga terendah, harga tertinggi] per orang, dalam rupiah. 0 = gratis
-   - parkir  : biaya parkir motor. Isi parkirLabel bila tampil berupa teks
+   - parkir  : biaya parkir per kendaraan. Isi parkirLabel bila tampil berupa teks
    - tambahan: [terendah, tertinggi] perkiraan biaya lain
-   - Total per orang dihitung otomatis di js/app.js (tiket + parkir + tambahan)
+   - Total per orang dihitung otomatis di js/app.js (tiket + biaya tambahan; parkir tidak termasuk)
    - video   : (opsional) lokasi file mp4. Thumbnail "Video" hanya muncul bila field ini ada
 
    PERLU DIVERIFIKASI sebelum dipakai sungguhan:

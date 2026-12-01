@@ -112,6 +112,7 @@ img { max-width: 100%; }
 .rincian .judul-kecil { font-size: .72rem; font-weight: 700; color: var(--pt-green-900); padding: .4rem .65rem; background: #e6eeeb; margin: 0; }
 .rincian .baris { display: flex; justify-content: space-between; align-items: baseline; gap: .25rem; padding: .38rem .5rem; font-size: .72rem; background: #fff; border-top: 1px solid var(--pt-mint-200); }
 .rincian dt { font-weight: 400; color: var(--pt-muted); white-space: nowrap; }
+.rincian .baris.parkir dt { white-space: normal; flex: 1; }
 .rincian dd { margin: 0; font-weight: 700; text-align: right; color: var(--pt-green-900); white-space: nowrap; }
 .rincian .baris.total { background: var(--pt-mint-100); }
 .rincian .baris.total dt { font-weight: 700; color: var(--pt-green-900); }

@@ -43,10 +43,9 @@ const PT = (() => {
 
   /* ---- hitung biaya (total selalu dihitung dari data, tidak diketik manual) ---- */
   const hitung = (d) => {
-    const parkir = d.parkir || 0;
     return {
-      totalMin: d.tiket[0] + parkir + d.tambahan[0],
-      totalMax: d.tiket[1] + parkir + d.tambahan[1]
+      totalMin: d.tiket[0] + d.tambahan[0],
+      totalMax: d.tiket[1] + d.tambahan[1]
     };
   };
   const biaya = (d) => {
@@ -73,7 +72,7 @@ const PT = (() => {
            <p class="judul-kecil">Rincian Biaya Perkiraan</p>
            <dl class="m-0">
              <div class="baris"><dt>Tiket Masuk</dt><dd>${b.tiket}</dd></div>
-             <div class="baris"><dt>Parkir</dt><dd>${esc(b.parkir)}</dd></div>
+             <div class="baris parkir"><dt>Parkir (per kendaraan, tidak termasuk total)</dt><dd>${esc(b.parkir)}</dd></div>
              <div class="baris"><dt>Biaya Tambahan</dt><dd>${b.tambahan}</dd></div>
              <div class="baris total"><dt>Total / orang</dt><dd>${b.total}</dd></div>
            </dl>

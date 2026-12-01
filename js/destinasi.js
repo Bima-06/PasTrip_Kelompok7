@@ -11,14 +11,16 @@
   const KATEGORI_LAMA = { Petualangan: 'Wisata Alam', Pantai: 'Wisata Pantai', Religi: 'Wisata Religi' };
   const el = (id) => document.getElementById(id);
 
-  /* ---------- filter harga memakai harga tiket terendah ----------
-     Gratis = 0 | < 25.000 = 1 s.d. 24.999 | 25.000 - 75.000 = batas inklusif | > 75.000 */
-  const cocokHarga = (t, h) => {
-    if (h === 'gratis') return t === 0;
-    if (h === 'murah') return t > 0 && t < 25000;
-    if (h === 'sedang') return t >= 25000 && t <= 75000;
-    if (h === 'mahal') return t > 75000;
-    return true;
+  /* ---------- filter harga cocok bila rentang tiket dan filter beririsan ---------- */
+  const BATAS_HARGA = {
+    gratis: [0, 0],
+    murah: [1, 24999],
+    sedang: [25000, 75000],
+    mahal: [75001, Infinity]
+  };
+  const cocokHarga = ([min, max], h) => {
+    const batas = BATAS_HARGA[h];
+    return !batas || (min <= batas[1] && max >= batas[0]);
   };
 
   const baca = () => {
@@ -74,7 +76,7 @@
       if (!teks.includes(state.q.toLowerCase())) return false;
     }
     if (state.kat.length && !state.kat.includes(d.kategori)) return false;
-    if (!cocokHarga(d.tiket[0], state.harga)) return false;
+    if (!cocokHarga(d.tiket, state.harga)) return false;
     return state.fas.every((f) => d.fasilitas.includes(f));
   };
   const urutkan = (arr) => {

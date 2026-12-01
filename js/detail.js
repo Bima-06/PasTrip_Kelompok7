@@ -64,7 +64,7 @@
             <h2>Rincian Biaya Perkiraan</h2>
             <dl class="rincian">
               <div class="baris"><dt>Tiket Masuk</dt><dd>${b.tiket}</dd></div>
-              <div class="baris"><dt>${d.parkirLabel ? 'Parkir' : 'Parkir Motor'}</dt><dd>${PT.esc(b.parkir)}</dd></div>
+              <div class="baris parkir"><dt>Parkir (per kendaraan, tidak termasuk total)</dt><dd>${PT.esc(b.parkir)}</dd></div>
               <div class="baris"><dt>Biaya Tambahan</dt><dd>${b.tambahan}</dd></div>
               <div class="baris total"><dt>Total / orang</dt><dd>${b.total}</dd></div>
             </dl>
