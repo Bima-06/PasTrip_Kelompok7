@@ -136,7 +136,7 @@ const PT = (() => {
             <p class="mb-0">Informasi wisata Nusantara: biaya perkiraan, fasilitas, dan akses yang transparan.</p>
           </div>
           <div class="col-6 col-md-2"><h2>Jelajahi</h2><ul><li><a href="index.html">Beranda</a></li><li><a href="destinasi.html">Semua Destinasi</a></li><li><a href="index.html#kategori">Kategori Wisata</a></li></ul></div>
-          <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="#footer">Tentang Kami</a></li><li><a href="#footer">FAQ</a></li><li><a href="#footer">Kebijakan Privasi</a></li></ul></div>
+          <div class="col-6 col-md-2"><h2>Informasi</h2><ul><li><a href="tentang.html">Tentang Kami</a></li><li><a href="faq.html">FAQ</a></li><li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li></ul></div>
           <div class="col-12 col-md-3"><h2>Kontak</h2><ul><li><a href="mailto:${KONTAK.email}">${KONTAK.email}</a></li><li><a href="https://wa.me/${KONTAK.nomorWhatsApp.replace(/\D/g, '')}">WhatsApp: ${KONTAK.nomorWhatsApp}</a></li><li><a href="${KONTAK.sosialUrl}" target="_blank" rel="noopener noreferrer">${KONTAK.sosial}</a></li></ul></div>
         </div>
         <hr>
