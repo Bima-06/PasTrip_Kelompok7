@@ -72,7 +72,7 @@
             <div class="d-grid gap-2">
               ${PT.KONTAK.wa !== 'ISI_DI_SINI' ? `<a class="btn btn-pt" href="https://wa.me/${encodeURIComponent(PT.KONTAK.wa)}?text=${encodeURIComponent('Halo, saya ingin bertanya tentang tiket ' + d.nama)}" target="_blank" rel="noopener">Hubungi via WhatsApp</a>` : ''}
               ${PT.KONTAK.tel !== 'ISI_DI_SINI' ? `<a class="btn btn-outline-pt" href="tel:${PT.esc(PT.KONTAK.tel)}">Telepon Pengelola</a>` : ''}
-              ${PT.KONTAK.wa === 'ISI_DI_SINI' && PT.KONTAK.tel === 'ISI_DI_SINI' ? '<p class="catatan-kecil mb-0">Kontak pengelola belum tersedia.</p>' : ''}
+              ${PT.KONTAK.wa === 'ISI_DI_SINI' && PT.KONTAK.tel === 'ISI_DI_SINI' ? `<a class="btn btn-pt" href="https://wa.me/${PT.KONTAK.nomorWhatsApp.replace(/\D/g, '')}?text=${encodeURIComponent('Halo, saya ingin bertanya tentang pengelola ' + d.nama)}" target="_blank" rel="noopener">Hubungi Pengelola</a>` : ''}
             </div>
           </div>
         </aside>
