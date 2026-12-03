@@ -8,8 +8,7 @@ const PT = (() => {
   const FASILITAS = ['Parkir', 'Toilet', 'Musala', 'Warung Makan', 'Penginapan', 'Akses Disabilitas'];
   const DIPERBARUI = '12 Okt 2026';
   const KONTAK_PLACEHOLDER = 'ISI_DI_SINI';
-  const KONTAK = { wa: KONTAK_PLACEHOLDER, tel: KONTAK_PLACEHOLDER, email: 'Pastrip@wisata.id', nomorWhatsApp: '+6288905935301', sosial: '@PasTrip', sosialUrl: 'https://www.instagram.com/PasTrip/' };
-
+  const KONTAK = { wa: '6288905935301', tel: '+6288905935301', email: 'Pastrip@wisata.id', nomorWhatsApp: '+6288905935301', sosial: '@PasTrip', sosialUrl: 'https://www.instagram.com/PasTrip/' };
   
   const ICONS = {
     mountain: '<circle cx="12" cy="13" r="4" fill="#f4b642" stroke="#f4b642"/><path d="M12 2v3M7 5l2 3m8-3-2 3M4 9l3 2m13-2-3 2" stroke="#f4b642"/><path d="M1 17 6.5 8 12 16 17.5 8 23 17Z" fill="#0f6b56" stroke="#0f6b56"/><path d="M11 16h2l5 8H6z" fill="#e0f3ee" stroke="none"/><path d="M12 18v1m0 2v1" fill="none" stroke="#0f6b56" stroke-width="1"/>',
