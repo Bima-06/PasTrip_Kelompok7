@@ -1,5 +1,3 @@
-/* Halaman Destinasi: pencarian, filter, urutan, pagination.
-   Semua pilihan disimpan di URL (?q=&kat=&harga=&fas=&urut=&hal=) agar bisa dibagikan. */
 (() => {
   PT.layout('destinasi');
 
@@ -11,7 +9,7 @@
   const KATEGORI_LAMA = { Petualangan: 'Wisata Alam', Pantai: 'Wisata Pantai', Religi: 'Wisata Religi' };
   const el = (id) => document.getElementById(id);
 
-  /* ---------- filter harga cocok bila rentang tiket dan filter beririsan ---------- */
+  
   const BATAS_HARGA = {
     gratis: [0, 0],
     murah: [1, 24999],
@@ -46,7 +44,7 @@
     history.replaceState(null, '', s ? '?' + s : location.pathname);
   };
 
-  /* ---------- bangun kontrol filter ---------- */
+  
   const cek = (tipe, nama, nilai, label, id) =>
     `<div class="form-check"><input class="form-check-input" type="${tipe}" name="${nama}" value="${PT.esc(nilai)}" id="${id}">
        <label class="form-check-label" for="${id}">${PT.esc(label)}</label></div>`;
@@ -69,7 +67,7 @@
     };
   };
 
-  /* ---------- logika ---------- */
+  
   const cocok = (d) => {
     if (state.q) {
       const teks = `${d.nama} ${d.lokasi} ${d.kategori}`.toLowerCase();
@@ -133,7 +131,7 @@
     isiForm(); render(); tutupPanel();
   };
 
-  /* ---------- event ---------- */
+  
   el('form-cari').addEventListener('submit', (e) => { e.preventDefault(); terapkan(); });
   el('form-filter').addEventListener('submit', (e) => { e.preventDefault(); terapkan(); });
   el('form-filter').addEventListener('change', () => { dariForm(); render(); });

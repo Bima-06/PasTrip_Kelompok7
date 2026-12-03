@@ -1,7 +1,3 @@
-/* ==========================================================
-   PasTrip - fungsi bersama (format rupiah, kartu, navbar, footer)
-   Dipakai oleh semua halaman. Dimuat setelah data.js.
-   ========================================================== */
 const PT = (() => {
   const KUNCI_TEMA = 'pastrip-tema';
   document.documentElement.dataset.theme = localStorage.getItem(KUNCI_TEMA) === 'gelap' ? 'gelap' : 'terang';
@@ -14,7 +10,7 @@ const PT = (() => {
   const KONTAK_PLACEHOLDER = 'ISI_DI_SINI';
   const KONTAK = { wa: KONTAK_PLACEHOLDER, tel: KONTAK_PLACEHOLDER, email: 'Pastrip@wisata.id', nomorWhatsApp: '+6288905935301', sosial: '@PasTrip', sosialUrl: 'https://www.instagram.com/PasTrip/' };
 
-  /* ---- ikon (garis, 24px) ---- */
+  
   const ICONS = {
     mountain: '<circle cx="12" cy="13" r="4" fill="#f4b642" stroke="#f4b642"/><path d="M12 2v3M7 5l2 3m8-3-2 3M4 9l3 2m13-2-3 2" stroke="#f4b642"/><path d="M1 17 6.5 8 12 16 17.5 8 23 17Z" fill="#0f6b56" stroke="#0f6b56"/><path d="M11 16h2l5 8H6z" fill="#e0f3ee" stroke="none"/><path d="M12 18v1m0 2v1" fill="none" stroke="#0f6b56" stroke-width="1"/>',
     landmark: '<line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/>',
@@ -35,13 +31,13 @@ const PT = (() => {
   const svg = (nama, ukuran = 24) =>
     `<svg width="${ukuran}" height="${ukuran}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[nama]}</svg>`;
 
-  /* ---- format ---- */
+  
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const titik = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const rp = (n) => (n === 0 ? 'Gratis' : 'Rp ' + titik(n));
   const rentang = (a, b) => (a === b ? rp(a) : 'Rp ' + titik(a) + '-' + titik(b));
 
-  /* ---- hitung biaya (total selalu dihitung dari data, tidak diketik manual) ---- */
+  
   const hitung = (d) => {
     return {
       totalMin: d.tiket[0] + d.tambahan[0],
@@ -58,11 +54,11 @@ const PT = (() => {
     };
   };
 
-  /* ---- foto: file di /img, bila belum ada tampil gradasi kategori ---- */
+  
   const fotoSrc = (d, n) => `img/${d.id}${n ? '-' + n : ''}.webp`;
   const img = (src, alt) => `<img class="foto" src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async" onerror="this.remove()">`;
 
-  /* ---- kartu destinasi ---- */
+  
   const kartu = (d, mode) => {
     const k = KAT_KELAS[d.kategori];
     const b = biaya(d);
@@ -90,7 +86,7 @@ const PT = (() => {
     </article>`;
   };
 
-  /* ---- navbar dan footer (disisipkan agar tidak diulang di tiap halaman) ---- */
+  
   const layout = (aktif) => {
     const menu = [
       ['Beranda', 'index.html', 'beranda'],

@@ -1,4 +1,3 @@
-/* Halaman Detail: dibangun dari data.js berdasarkan ?id= */
 (() => {
   PT.layout('destinasi');
 
@@ -19,7 +18,7 @@
   const k = PT.KAT_KELAS[d.kategori];
   const b = PT.biaya(d);
   const bintang = (n) => { const r = Math.round(n * 2) / 2; return '★'.repeat(Math.floor(r)) + (r % 1 ? '½' : '') + '☆'.repeat(5 - Math.ceil(r)); };
-  /* Galeri memakai label tipe saja; media akan ditampilkan bila tersedia. */
+  
   const galeri = [
     { tipe: 'Foto' },
     { tipe: 'Foto' },
@@ -110,13 +109,13 @@
       </div>
     </section>`;
 
-  /* galeri interaktif: klik thumbnail untuk mengganti foto utama */
+  
   const utama = document.getElementById('galeri-utama');
   const tampil = (i) => {
     const g = galeri[i];
     const tag = `<span class="tag-atas">${labelTipe(g)}</span>`;
     if (g.tipe === 'Video') {
-      /* video dimuat hanya saat diklik (preload="none") supaya halaman tetap ringan */
+      
       utama.innerHTML = `<video class="video-utama" controls preload="none" playsinline poster="${PT.fotoSrc(d, i + 1)}" aria-label="Video ${PT.esc(d.nama)}">
           <source src="${PT.esc(d.video)}" type="video/mp4">Browser kamu belum mendukung video.</video>${tag}`;
       utama.querySelector('source').addEventListener('error', () => {

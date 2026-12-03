@@ -1,19 +1,3 @@
-/* ==========================================================
-   Data destinasi PasTrip (data contoh untuk tugas Desain Web)
-
-   Cara membaca angka:
-   - tiket   : [harga terendah, harga tertinggi] per orang, dalam rupiah. 0 = gratis
-   - parkir  : biaya parkir per kendaraan. Isi parkirLabel bila tampil berupa teks
-   - tambahan: [terendah, tertinggi] perkiraan biaya lain
-   - Total per orang dihitung otomatis di js/app.js (tiket + biaya tambahan; parkir tidak termasuk)
-   - video   : (opsional) lokasi file mp4. Thumbnail "Video" hanya muncul bila field ini ada
-
-   PERLU DIVERIFIKASI sebelum dipakai sungguhan:
-   - Tarif tiket dan parkir (sumber berita; bisa berubah)
-   - Jam operasional, biaya tambahan, fasilitas, dan rute (perkiraan)
-   - Rating dan ulasan: data contoh, bukan data nyata
-   - Nomor WhatsApp dan telepon: nomor contoh
-   ========================================================== */
 const DESTINASI = [
   {
     id: 'pantai-parangtritis', urutan: 1, nama: 'Pantai Parangtritis', kategori: 'Wisata Pantai',

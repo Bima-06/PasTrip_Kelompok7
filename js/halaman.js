@@ -1,4 +1,3 @@
-/* Halaman informasi statis yang memakai tata letak bersama. */
 (() => {
   const halaman = document.body.dataset.halaman;
   PT.layout(halaman);
